@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Builder - Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Create Form</h2>
+<label>Form Title:</label>
+<input type="text" id="formTitle" placeholder="Enter form title">
+<div id="fieldsContainer"></div>
+
+<h3>Add Field</h3>
+<input type="text" id="fieldLabel" placeholder="Field Label">
+<select id="fieldType">
+  <option value="text">Text</option>
+  <option value="radio">Radio</option>
+  <option value="checkbox">Checkbox</option>
+  <option value="dropdown">Dropdown</option>
+</select>
+<input type="text" id="fieldOptions" placeholder="Options comma separated (for radio/checkbox/dropdown)">
+<button onclick="addField()">Add Field</button>
+
+<button onclick="submitForm()">Submit Form</button>
+
+<script src="script.js"></script>
+</body>
+</html>

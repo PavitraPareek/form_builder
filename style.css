@@ -1,0 +1,83 @@
+/* --- General Page Styling --- */
+body {
+  font-family: 'Arial', sans-serif;
+  padding: 30px;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* --- Form Container --- */
+#fieldsContainer, #formContainer {
+  margin-top: 20px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* --- Inputs, Selects, Buttons --- */
+input[type="text"], select {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus, select:focus {
+  border-color: #4CAF50;
+  outline: none;
+  box-shadow: 0 0 5px #4CAF50;
+}
+
+/* --- Buttons --- */
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #4CAF50, #45a049);
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #45a049, #4CAF50);
+}
+
+/* --- Field Boxes --- */
+.field-item {
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-left: 6px solid #4CAF50;
+  background-color: #e8f5e9;
+  border-radius: 8px;
+}
+
+/* --- Labels --- */
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* --- Checkbox & Radio Styling --- */
+input[type="checkbox"], input[type="radio"] {
+  margin-right: 8px;
+  accent-color: #4CAF50; /* modern browsers support colorful checkboxes/radios */
+}
+
+/* --- Dropdown Styling --- */
+select {
+  background-color: #f0f0f0;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  body { padding: 15px; }
+  input[type="text"], select, button { width: 100%; }
+}
